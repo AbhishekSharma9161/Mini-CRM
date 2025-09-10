@@ -1,0 +1,17 @@
+import Head from 'next/head';
+import { AuthProvider } from '../context/AuthContext';
+import '../styles/globals.css';
+
+export default function App({ Component, pageProps }) {
+  return (
+    <>
+      <Head>
+        <title>Mini CRM - Sales Management Made Simple</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+      </Head>
+      <AuthProvider>
+        <Component {...pageProps} />
+      </AuthProvider>
+    </>
+  );
+}

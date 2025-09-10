@@ -1,0 +1,20 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Alice Rep",
+      "email": "alice@acme.com",
+      "password": "$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+      "role": "rep"
+    },
+    {
+      "id": "u2",
+      "name": "Bob Manager",
+      "email": "bob@acme.com",
+      "password": "$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+      "role": "manager"
+    }
+  ],
+  "leads": [],
+  "opportunities": []
+}

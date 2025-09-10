@@ -1,0 +1,27 @@
+{
+  "name": "mini-crm",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A full-stack CRM application for sales teams",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "dev:frontend": "next dev",
+    "dev:backend": "echo 'Backend runs with Next.js API routes'",
+    "clean": "rm -rf .next out"
+  },
+  "dependencies": {
+    "next": "14.0.0",
+    "react": "^18",
+    "react-dom": "^18",
+    "jsonwebtoken": "^9.0.2",
+    "bcryptjs": "^2.4.3",
+    "fs-extra": "^11.1.1"
+  },
+  "devDependencies": {
+    "eslint": "^8",
+    "eslint-config-next": "14.0.0"
+  }
+}
